@@ -1,0 +1,6 @@
+# 💫 About Me:
+🔭 I'm currently working on Minecraft server plugins and anti-cheat systems.<br>👯 I'm looking to collaborate on open-source Minecraft and Java projects.<br>🤝 I'm looking for help with advanced anti-cheat detection and distributed systems.<br>🌱 I'm currently learning Java, Python, and network security.<br>💬 Ask me about Minecraft plugin development, Paper/Folia, Velocity, and Discord bots.<br>⚡ Fun fact: I'm an amateur developer from Vietnam who enjoys building tools for Minecraft communities.
+
+
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
